@@ -10,6 +10,13 @@ Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
 | Battery | ??? | INT33FE | N/A | |
 | Wifi | Broadcom 43430 SDIO | N/A | brcmfmac | Kernel complains about ISO3166 codes |
 
+# I2C Bus Map
+
+| Bus | Address | Device | Note |
+| --- | ------- | ------ | ---- |
+|  5  |   0x30  | CHPN0001 | Touch Panel |
+|  2  |   N/A   | BOSC0200 | Accelerometer |
+
 # Datasheets:
 * Touch Panel: https://gitlab.com/antruziliak/icn8528/tree/master/SPECS
 
