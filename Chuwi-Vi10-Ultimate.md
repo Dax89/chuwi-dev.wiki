@@ -7,7 +7,7 @@ Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
 |------|------|------|--------| ------ | ----- |
 | Touch Panel | Chipone 8XXX | CHPN0001 | chipone_ts | WIP | *Driver in development* |
 | Accelerometer | Bosch | N/A | N/A | NO | |
-| Battery | N/A | INT33FE | N/A | NO | |
+| Battery | XPOWER Battery Device | INT33FE | N/A | NO | |
 | Wifi | Broadcom 43430 SDIO | N/A | brcmfmac | NO | Kernel complains about ISO3166 codes |
 | Audio | N/A | ESSX8316 | alsa | NO | Device detected, but no sound |
 | Camera | N/A | OVTI2680 | N/A | N/A | Camera needs testing |
