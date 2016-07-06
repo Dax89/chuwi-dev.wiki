@@ -3,18 +3,23 @@
 Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
 
 # Hardware Table
-| Type | Name | ACPI | Driver | Notes |
-|------|------|------|--------|-------|
-| Touch Panel | Chipone 8XXX | CHPN0001 | chipone_ts | *Driver in development* |
-| Accelerometer | Bosch | N/A | N/A | |
-| Battery | ??? | INT33FE | N/A | |
-| Wifi | Broadcom 43430 SDIO | N/A | brcmfmac | **Kernel complains about ISO3166 codes** |
+| Type | Name | ACPI | Driver | Works | Notes |
+|------|------|------|--------| ------ | ----- |
+| Touch Panel | Chipone 8XXX | CHPN0001 | chipone_ts | WIP | *Driver in development* |
+| Accelerometer | Bosch | N/A | N/A | NO | |
+| Battery | N/A | INT33FE | N/A | NO | |
+| Wifi | Broadcom 43430 SDIO | N/A | brcmfmac | NO | Kernel complains about ISO3166 codes |
+| Audio | N/A | ESSX8316 | alsa | NO | Device detected, but no sound |
+| Camera | N/A | OVTI2680 | N/A | N/A | Camera needs testing |
 
 # I2C Bus Map
 
 | Bus | Address | Device | Note |
 | --- | ------- | ------ | ---- |
+|  0  |   N/A   | OVTI2680 | Camera |
+|  1  |   N/A   | ESSX8316 | Sound Card |
 |  2  |   N/A   | BOSC0200 | Accelerometer |
+|  2  |   N/A   | OVTI2680 | Camera |
 |  5  |   0x30  | CHPN0001 | Touch Panel |
 
 # Datasheets:
