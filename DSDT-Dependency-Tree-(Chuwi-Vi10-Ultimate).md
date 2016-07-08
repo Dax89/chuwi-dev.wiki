@@ -7,3 +7,6 @@ DSDT Dependency Tree of some devices.
   + ```INT33F4```: XPOWER PMIC Controller
   + ```INT33FF```: GPIO Controller (NORTH)
   + ```INT33BD```: Intel Baytrail Mailbox Device
+
+### Kernel Configuration
+* INT33F4: X-Powers AXP series PMICs with I2C (CONFIG_MFD_AXP20X_I2C)
