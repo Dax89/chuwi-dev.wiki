@@ -9,4 +9,4 @@ DSDT Dependency Tree of some devices.
   + ```INT33BD```: Intel Baytrail Mailbox Device
 
 ### Kernel Configuration
-* ```INT33F4```: X-Powers AXP series PMICs with I2C (CONFIG_MFD_AXP20X_I2C)
+* ```INT33F4```: CONFIG_MFD_AXP20X_I2C, "_X-Powers AXP series PMICs with I2C_"
