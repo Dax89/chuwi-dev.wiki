@@ -27,4 +27,7 @@ Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
 * Touch Panel: https://gitlab.com/antruziliak/icn8528/tree/master/SPECS
 
 # Other Informations
-* Experimental polling-based driver: https://gitlab.com/SergK/icn85xx/
+* Experimental polling-based driver: https://gitlab.com/SergK/icn85xx
+* HDMI Audio:
+  * https://01.org/ubuntu-hdmi
+  * https://github.com/mariodebian/oem-audio-i915-baytrail-dkms
