@@ -15,3 +15,8 @@ If you have other Chipone based tablet execute (compiles the driver with hardcod
 ```
 make
 ```
+
+Install the driver with:
+```
+sudo make install
+```
