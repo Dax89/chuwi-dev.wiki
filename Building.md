@@ -20,3 +20,8 @@ Install the driver with:
 ```
 sudo make install
 ```
+
+If you want to remove the driver execute:
+```
+sudo make uninstall
+```
