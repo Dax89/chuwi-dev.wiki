@@ -25,6 +25,7 @@ Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
 
 # Datasheets:
 * Touch Panel: https://gitlab.com/antruziliak/icn8528/tree/master/SPECS
+* XPOWER Battery Controller: http://composter.com.ua/documents/AXP288_ver1.07.pdf
 
 # Other Informations
 * Experimental polling-based driver: https://gitlab.com/SergK/icn85xx
