@@ -32,6 +32,7 @@ Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
   * https://gitlab.com/SergK/icn85xx
 * I2C:
   * https://github.com/torvalds/linux/commit/894acb2f823b13afacfe40b02efbd9146af58586
+  * http://lxr.free-electrons.com/source/drivers/i2c/busses/i2c-designware-baytrail.c
 * HDMI Audio:
   * https://01.org/ubuntu-hdmi
   * https://github.com/mariodebian/oem-audio-i915-baytrail-dkms
