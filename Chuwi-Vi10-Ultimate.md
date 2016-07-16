@@ -19,7 +19,7 @@ Chuwi Vi10 Ultimate is equipped with Intel CherryTrail Z-8300 SoC
 |  0  |   N/A   | OVTI2680 | Camera |
 |  1  |   N/A   | ESSX8316 | Sound Card |
 |  1  |   0x6B  | INT33FE | Battery Module |
-|  2  |   N/A   | BOSC0200 | Accelerometer |
+|  2  |   0x18   | BOSC0200 | Accelerometer |
 |  2  |   N/A   | OVTI2680 | Camera |
 |  5  |   0x30  | CHPN0001 | Touch Panel |
 
