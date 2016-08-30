@@ -11,6 +11,11 @@ If you have the Chuwi Hi10 execute (compiles the driver with hardcoded 1920x1080
 make hi10
 ```
 
+If you have the Chuwi Vi8 Plus execute (compiles the driver with hardcoded 1280x800 screen resolution):
+```
+make vi8plus
+```
+
 If you have other Chipone based tablet execute (compiles the driver with hardcoded 1366x768 screen resolution):
 ```
 make
